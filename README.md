@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pytest_bdd للغة APL
 
 اختبارات BDD داخل pytest. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_bdd`.
